@@ -1,0 +1,314 @@
+/* CSS pour toute la page (CSS général) */
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+h2 {
+  font-family: papyrus;
+  color: #574225;
+  font-weight: bold;
+}
+
+p {
+  color: #574225;
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* Dernier plan (background) */
+
+.parchemin {
+  width: 100%;
+  z-index: -1;
+  position: fixed;
+}
+
+/* Titre et menu */
+
+header {
+  background-color: #e0c594;
+  border-radius: 10px;
+  box-shadow: -3px 3px 20px #987b44;
+  padding: 20px;
+  text-align: center;
+  width: 80%;
+  margin: 0px auto;
+  margin-bottom: 100px;
+  position: relative;
+  top: 50px;
+}
+
+h1 {
+  padding: 0px 0px 5px 0px;
+  font-family: papyrus;
+  color: #574225;
+  font-weight: bold;
+  font-size: 50px;
+  margin: 20px 10px;
+}
+
+nav {
+  background-color: #574225;
+  padding: 10px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  width: 60%;
+  margin: 0px auto;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #e0c594;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  border: 2px solid #e0c594;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+#lien-eau {
+  color: #9ecdf4;
+}
+
+#lien-terre {
+  color: #8ab980;
+}
+
+#lien-feu {
+  color: #ec7b7b;
+}
+
+#lien-air {
+  color: #c4faf4;
+}
+
+/* Introduction */
+
+#intro {
+  text-align: center;
+  width: 60%;
+  margin: 70px auto 50px auto;
+  font-size: 115%;
+  background-color: #e0c594;
+  padding: 30px;
+  border-radius: 30px;
+  box-shadow: -3px 3px 20px #987b44;
+  font-weight: bold;
+}
+
+#intro h2 {
+  margin-bottom: 15px;
+}
+
+#intro u {
+  text-decoration: none;
+  text-align: center;
+  color: #574225;
+  padding: 20px;
+}
+
+#intro u img {
+  width: 10%;
+}
+
+#intro li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#intro p {
+  text-indent: 20px;
+}
+
+/* Contenu principal */
+
+#elements {
+  width: 80%;
+  margin: 0px auto;
+  background-color: #e0c594;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+#elements p {
+  font-size: 15px;
+  width: 90%;
+  text-indent: 20px;
+}
+
+/*/* CSS des sections des éléments */
+
+.sticky-title {
+  position: sticky;
+  top: 0;
+  background-color: #e0c594;
+  width: fit-content;
+  padding: 7px;
+  border-radius: 10px;
+  border: 5px solid #574225;
+}
+
+#eau h2 {
+  color: #2a608d;
+}
+
+#terre h2 {
+  color: #294e20;
+}
+
+#feu h2 {
+  color: #752c2c;
+}
+
+#air h2 {
+  color: #4e615e;
+}
+
+.section-style {
+  /*background-color: #ff0404;*/
+  width: 97%;
+  margin: 20px auto;
+  display: flex;
+  flex: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: space-around;
+}
+
+.cont-p {
+  /*background-color: #ff03d1;*/
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.cont-img {
+  /*background-color: #ffe100;*/
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+#eau {
+  background-color: #9ecdf4;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+#terre {
+  background-color: #8ab980;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+#feu {
+  background-color: #ec7b7b;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+#air {
+  background-color: #c4faf4;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Images */
+
+figcaption {
+  color: #574225;
+  font-weight: bold;
+  text-align: left;
+}
+
+#elements img {
+  width: 80%;
+  border-radius: 10px;
+}
+
+/* Lien vers le menu */
+
+#retour {
+  background-color: #574225;
+  width: fit-content;
+  border: 2px solid #e0c594;
+  padding: 10px;
+  border-radius: 10px;
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+}
+
+#lien-menu {
+  text-decoration: none;
+  color: #e0c594;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+  width: 100%;
+  margin: 0px auto;
+  margin-top: 30px;
+  background-color: #e0c594;
+  padding: 20px;
+  box-shadow: -3px 3px 20px #987b44;
+}
+
+h3 {
+  color: #574225;
+  text-align: center;
+  margin-bottom: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h4 {
+  color: #574225;
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#liens-ref {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+}
+
+#texte-ref {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+#images-ref {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+#liens-ref li {
+  font-size: 70%;
+}
